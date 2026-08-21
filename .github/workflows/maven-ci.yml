@@ -33,3 +33,6 @@ jobs:
 
       - name: Package Application
         run: mvn clean package
+
+      - name: Build Docker Image
+        run: docker build -t olaniyan/stock-analyzer:1.0 .

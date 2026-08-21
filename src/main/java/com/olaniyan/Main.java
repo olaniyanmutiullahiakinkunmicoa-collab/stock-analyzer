@@ -11,7 +11,7 @@ public class Main {
         System.out.println("Average Price: " +
                 analyzer.calculateAveragePrice(prices));
 
-        System.out.println("Maximum Price: " +
+        System.out.println("Maximum Stock Price: " +
                 analyzer.findMaximumPrice(prices));
 
     }
