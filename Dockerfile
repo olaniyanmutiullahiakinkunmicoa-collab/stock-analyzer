@@ -1,6 +1,6 @@
 # ---------- Stage 1 ----------
 
-FROM eclipse-temurin:21-jdk As  builder
+FROM eclipse-temurin:21-jdk AS  builder
 
 
 WORKDIR /app
