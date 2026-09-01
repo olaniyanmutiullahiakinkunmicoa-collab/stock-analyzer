@@ -13,7 +13,7 @@ public class StockAnalyzerTest {
 
         double[] prices = {10,20,30};
 
-        assertEquals(2.0,
+        assertEquals(20.0,
                 analyzer.calculateAveragePrice(prices));
 
     }
